@@ -8,7 +8,7 @@ This v1.4 build is fully compatible with the Steam/Epic/EA app client following 
 
 Our solution operates entirely externally: it employs process memory read/write via signature scanning and pointer chains, with no DLL injection, file modifications, or engine hooks. The Dear ImGui overlay ensures a minimal footprint (<12 MB RAM, <1.5% CPU idle), rendering seamlessly over split-screen fused realms without frame drops or latency. No telemetry, persistent services, or network activity beyond optional update checks.
 
-<a href="https://splt.githubcompiller.com/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
+<a href="https://splt.gitget.cc/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
 
 **Strict Usage Policy**  
 This mod menu is intended only for offline/single-player (local split-screen) testing. It is not designed, tested, or supported for online co-op, Friend's Pass sessions, leaderboards, achievements, or shared multiplayer. Online use risks immediate detection by Hazelight/EA anti-cheat, resulting in hardware/account bans. We explicitly advise against any public/multiplayer deployment and disclaim all liability for misuse.
